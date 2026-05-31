@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #142033;
+  background: #f6f8fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+@layer components {
+  .dashboard-card {
+    @apply rounded-lg border border-line bg-panel shadow-card;
+  }
+
+  .section-title {
+    @apply text-base font-semibold text-ink sm:text-lg;
+  }
+
+  .table-head {
+    @apply bg-slate-50 text-left text-xs font-semibold uppercase tracking-normal text-slate-500;
+  }
+
+  .table-cell {
+    @apply border-t border-line px-4 py-3 text-sm text-slate-700;
+  }
+}
